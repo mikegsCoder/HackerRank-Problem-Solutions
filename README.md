@@ -1,2 +1,82 @@
-# HackerRank-Problem-Solutions
-HackerRank problem solutions with C#
+# HackerRank Problem Solutions
+### HackerRank problem solutions with C#
+
+ - Solve Me Fitst
+ - Sock Merchant
+ - Counting Valleys
+ - Repeated String
+ - 2D Array DS
+ - New Year Chaos
+ - Flipping the Matrix
+ - Two Strings
+ - Count Triplets
+ - Sherlock and Anagrams
+ - Mark and Toys
+ - Fraudulent Activity Notifications
+ - Merge Sort Counting Inversions
+ - Sorting Comparator
+ - Frequency Queries
+ - Arrays Left Rotation
+ - Minimum Swaps 2
+ - Array Manipulation
+ - Strings Making Anagrams
+ - Alternating Characters
+ - Sherlock and the Valid String
+ - Special String Again
+ - Common Child
+ - Minimum Absolute Difference in Array
+ - Luck Balance
+ - Greedy Florist
+ - Max Min
+ - Reverse Shuffle Merge
+ - Hash Tables Ice Cream Parlor
+ - Pairs
+ - Minimum Time Required
+ - Maximum Subarray Sum
+ - Making Candies
+ - Max Array Sum
+ - Abbreviation
+ - Crossword Puzzle
+ - Recursive Digit Sum
+ - Castle On The Grid
+ - Min Max Riddle
+ - Largest Rectangle
+ - Balanced Brackets
+ - Recursion Davis Staircase
+ - Find The Nearest Clone
+ - Poisonous Plants
+ - Kruskal Really Special Subtree
+ - Connected Cells In Grid
+ - Matrix
+ - Candies
+ - DFS Connected Cell In Grid
+ - Flipping Bits
+ - Time Complexity Primality
+ - Friend Circle Queries
+ - Maximum Xor
+ - Climbing The Leaderboard
+ - The Hurdle Race
+ - Extra Long Factorials
+ - Non Divisible Subset
+ - Queens Attack II
+ - Organizing Containers Of Balls
+ - Encryption
+ - Bigger Is Greater
+ - Morgan And String
+ - Recursion Fibonacci Numbers
+ - Sparse Arrays
+ - Cycle Detection
+ - Left Rotation
+ - Swap Nodes
+ - Queues Tale Of Two Stacks
+ - Snakes And Ladders The Quickest Way Up
+ - The Coin Change Problem
+ - Sherlock And Cost
+ - Construct The Array
+ - Sam And Substrings
+ - Forming Magic Square
+ - The Time In Words
+ - The Grid Search
+ - 3D Surface Area
+ - Matrix Layer Rotation
+ - Absolute Permutation
