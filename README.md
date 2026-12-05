@@ -1,4 +1,7 @@
 # HackerRank Problem Solutions
+
+![TaskManager-AllTasks](https://mikegscoder.github.io/img/Common/Black-HackerRank.png)
+
 ### HackerRank problem solutions with C#
 
  - Solve Me Fitst
